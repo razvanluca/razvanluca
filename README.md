@@ -1,6 +1,6 @@
 # Hi, I'm Razvan Luca 👋
 
-### Senior Software Engineer | Enterprise Applications | Backend \& Full-Stack Development
+### Senior Software Engineer | Full-Stack Development | Java, JavaScript & TypeScript
 
 I'm a software engineer with **20+ years of professional experience** building, maintaining, and modernizing enterprise software systems, particularly in healthcare and other complex business environments.
 
